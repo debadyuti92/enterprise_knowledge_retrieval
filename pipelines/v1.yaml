@@ -1,0 +1,15 @@
+# v1 baseline: dense only, fixed-size chunks, no reranker, no metadata filters.
+name: v1
+description: Dense-only baseline with fixed 500-character windows.
+chunker: fixed
+chunk_size: 500
+chunk_overlap: 50
+dense_model: BAAI/bge-small-en-v1.5
+sparse: none
+fusion: none
+reranker: none
+filter_access: false
+filter_status: false
+top_k_chunks: 30
+final_k: 5
+abstain_threshold: 0.7706   # midpoint of tune-split gap, eval/results/retrieval_v1.json

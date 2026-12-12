@@ -1,0 +1,23 @@
+---
+doc_id: WIKI-HOME-CLAIM_STATUS
+doc_type: wiki
+product: home
+version: 2025
+effective_date: 2025-01-01
+status: current
+access_tier: public
+form_id: WIKI-HOME-CLAIM_STATUS
+facts: []
+stale: False
+---
+# Checking the status of a Home Insurance claim
+
+This article covers checking the status of a home insurance claim under our current terms.
+
+## Steps
+
+Log in to the customer portal and open your claim reference to see its status. Each step of the claim is updated as it is completed. If there is no update by the date in your decision letter, call the claims line.
+
+## Need more help
+
+Contact the support team through the customer portal.

@@ -1,0 +1,15 @@
+# v2: structure-aware chunks, hybrid dense + BM25 fused with RRF, cross-encoder reranker,
+# access-tier and status filters applied before retrieval.
+name: v2
+description: Hybrid retrieval with RRF fusion, reranking, structure-aware chunks and metadata filters.
+chunker: structure
+dense_model: BAAI/bge-small-en-v1.5
+sparse: bm25
+fusion: rrf
+rrf_k: 60
+reranker: cross-encoder/ms-marco-MiniLM-L-6-v2
+filter_access: true
+filter_status: true
+top_k_chunks: 30
+final_k: 5
+abstain_threshold: 2.8488   # midpoint of tune-split gap, eval/results/retrieval_v2.json
